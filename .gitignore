@@ -1,0 +1,10 @@
+venv/
+node_modules/
+package-lock.json
+__pycache__/
+*.pyc
+*.docx
+generate_hw3.js
+generate_docx.py
+generate_pdf.py
+confluent.properties
